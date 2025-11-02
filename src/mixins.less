@@ -1,20 +1,15 @@
-.borda-arredondada(@raio: @raioBorda) {
-  border-radius: @raio;
+.responsive(@max-width, @rules) {
+    @media screen and (max-width: @max-width) {
+        @rules();
+    }
 }
 
-.sombra() {
-  box-shadow: @sombraPadrao;
+.botao-padrao() {
+    display: block;
+    color: #fff;
+    text-align: center;
+    padding: 8px 0;
+    border-radius: 8px;
+    text-decoration: none;
 }
 
-.botao(@corFundo; @corTexto: #fff) {
-  background-color: @corFundo;
-  color: @corTexto;
-  padding: 10px 20px;
-  border: none;
-  cursor: pointer;
-  transition: all 0.3s ease;
-
-  &:hover {
-    opacity: 0.85;
-  }
-}
