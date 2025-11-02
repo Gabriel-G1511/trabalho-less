@@ -1,0 +1,37 @@
+@import "mapa.less";
+@import "variaveis.less";
+@import "mixins.less";
+
+    body {
+    background-color: @cores[primaria];
+    color: @cores[texto];
+    font-family: @fontePrincipal;
+    margin: 0;
+    padding: @espacamento;
+    }
+
+    .card {
+    background-color: @cores[fundo];
+    .borda-arredondada();
+    .sombra();
+    padding: @espacamento;
+    margin-bottom: @espacamento;
+    text-align: center;
+
+    h2 {
+        color: @cores[destaque];
+        font-size: 1.2rem;
+    }
+
+    p {
+        color: @cores[texto];
+        font-size: 0.9rem;
+    }
+
+    a {
+        .botao(@cores[sucesso]);
+        display: inline-block;
+        margin-top: 10px;
+        text-decoration: none;
+    }
+    }

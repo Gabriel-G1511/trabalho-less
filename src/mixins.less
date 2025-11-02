@@ -1,0 +1,20 @@
+.borda-arredondada(@raio: @raioBorda) {
+  border-radius: @raio;
+}
+
+.sombra() {
+  box-shadow: @sombraPadrao;
+}
+
+.botao(@corFundo; @corTexto: #fff) {
+  background-color: @corFundo;
+  color: @corTexto;
+  padding: 10px 20px;
+  border: none;
+  cursor: pointer;
+  transition: all 0.3s ease;
+
+  &:hover {
+    opacity: 0.85;
+  }
+}
